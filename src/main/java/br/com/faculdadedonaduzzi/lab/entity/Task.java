@@ -3,6 +3,8 @@ package br.com.faculdadedonaduzzi.lab.entity;
 import jakarta.persistence.*;
 import lombok.Data;
 
+import java.util.Date;
+
 @Data
 @Entity
 @Table(name = "tasks")
@@ -16,5 +18,6 @@ public class Task {
 
     @Enumerated(EnumType.STRING)
     private TaskStatus status;
-
+    private Date data_previsao;
+    
 }
